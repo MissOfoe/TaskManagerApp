@@ -34,21 +34,26 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
   },
   top: {
-    flex: 0.33,
     justifyContent: 'flex-start',
+    paddingBottom: 8,
+    alignItems: 'center',
+    paddingLeft: 16,
+    paddingRight: 16,
   },
   title: {
     fontSize: 14,
     fontWeight: '700',
     color: '#1E1E1E',
+    textAlign: 'center',
   },
   subtitle: {
     fontSize: 11,
     color: '#8A8A8A',
     marginTop: 4,
+    textAlign: 'center',
   },
   imageWrap: {
-    flex: 0.67,
+    flex: 1,
     marginTop: 8,
     borderRadius: 16,
     overflow: 'hidden',

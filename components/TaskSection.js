@@ -6,6 +6,11 @@ const tasks = [
   { id: '1', title: 'Mobile App Development' },
   { id: '2', title: 'Web Development' },
   { id: '3', title: 'Push Ups' },
+  { id: '4', title: 'Design Review' },
+  { id: '5', title: 'Client Meeting' },
+  { id: '6', title: 'Daily Standup' },
+  { id: '7', title: 'Code Refactor' },
+  { id: '8', title: 'Task Planning' },
 ];
 
 export default function TaskSection() {
